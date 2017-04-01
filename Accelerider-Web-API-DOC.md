@@ -129,7 +129,7 @@ params|type|description
 ```
 
 ## 获取文件下载地址
-- **POST** `http://api.pescn.top/netdiskdownload`
+- **POST** `http://api.pescn.top/filelinks`
 
 params|type|description
 |---|---|---
